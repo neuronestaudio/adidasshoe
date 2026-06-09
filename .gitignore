@@ -1,0 +1,38 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Cinematic landing — temp verification / build artifacts
+.tmp-frames/
+.tmp-verify.mjs
+.tmp-pdf.mjs
+
+.tmp-shots/
+.tmp-verify.mjs
+
+.vercel
+
+# Source video — the deployed site only needs the extracted /frames, so keep
+# the heavy raw mp4 out of git.
+public/videos/
